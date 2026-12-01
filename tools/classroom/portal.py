@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import json
 import re
+from hashlib import sha256
 from html import escape
 from typing import TYPE_CHECKING
 
@@ -115,6 +116,7 @@ def _tarjeta(plan: Plan, s: Sesion, raiz: Path, articulos: dict[str, Articulo]) 
 
 def generar(plan: Plan, raiz: Path, articulos: dict[str, Articulo]) -> str:
     c = plan.curso
+    css_version = sha256((raiz / "assets" / "tailwind.css").read_bytes()).hexdigest()[:12]
     ini, fin = plan.sesiones[0], plan.sesiones[-1]
     recesos = " y ".join(f"{r.day} de dic" for r in c.recesos)
     unidades = ""
@@ -181,7 +183,7 @@ def generar(plan: Plan, raiz: Path, articulos: dict[str, Articulo]) -> str:
     />
     <link rel="stylesheet" href="assets/vendor/fontawesome/css/all.min.css" />
 
-    <link href="assets/tailwind.css" rel="stylesheet" />
+    <link href="assets/tailwind.css?v={css_version}" rel="stylesheet" />
   </head>
 
   <body class="font-sans bg-gray-50 text-gray-800">
