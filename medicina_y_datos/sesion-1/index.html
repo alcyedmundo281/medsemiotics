@@ -1,0 +1,590 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Sesión 1 · Del caso clínico a la evidencia | Powersemiotics</title>
+    <meta
+      name="description"
+      content="Taller clínico de Medicina y Ciencia. Resuelve tres casos, cuenta pacientes simulados y comprende sensibilidad, especificidad y valores predictivos."
+    />
+    <link
+      rel="canonical"
+      href="https://powersemiotics.com/medsemiotics/medicina_y_datos/sesion-1/"
+    />
+    <link rel="stylesheet" href="sesion.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#actividad">Ir a la actividad</a>
+    <header>
+      <div class="tag">MEDICINA Y CIENCIA · SESIÓN 1</div>
+      <a class="back-link" href="../../medicina_y_datos.html#sesion-1"
+        >Medicina y Ciencia</a
+      >
+      <h1>Del caso clínico a la evidencia</h1>
+      <p>
+        Piensa con tu pareja, cuenta pacientes y explica qué harías después.
+      </p>
+      <p class="muted">Taller guiado de 90 minutos · Unidad 1</p>
+      <nav role="tablist" aria-label="Momentos del taller">
+        <button role="tab" aria-selected="true" data-panel="caso">Caso</button
+        ><button role="tab" aria-selected="false" data-panel="contar">
+          Contar pacientes</button
+        ><button role="tab" aria-selected="false" data-panel="clinica">
+          Más casos</button
+        ><button role="tab" aria-selected="false" data-panel="datos">
+          Datos</button
+        ><button role="tab" aria-selected="false" data-panel="tabla">
+          Tabla 2×2</button
+        ><button role="tab" aria-selected="false" data-panel="prevalencia">
+          Prevalencia</button
+        ><button role="tab" aria-selected="false" data-panel="cierre">
+          Cierre</button
+        ><button role="tab" aria-selected="false" data-panel="lecturas">
+          Lecturas y repaso
+        </button>
+      </nav>
+    </header>
+    <main id="actividad">
+      <noscript
+        ><p>
+          Activa JavaScript para usar las fichas y los cálculos. También puedes
+          <a href="hoja-trabajo.pdf">descargar la actividad imprimible</a>.
+        </p></noscript
+      >
+      <section id="contar" class="panel" role="tabpanel">
+        <h2>Cuenta antes de calcular</h2>
+        <p>
+          100 fichas representan pacientes de un estudio simulado. El estándar
+          de referencia identifica a 10 con enfermedad y a 90 sin ella.
+        </p>
+        <div class="actions">
+          <button id="revealTest">Aplicar la prueba X</button
+          ><button id="positivesOnly">Ver solo los positivos</button
+          ><button id="resetPeople">Empezar de nuevo</button>
+        </div>
+        <div class="grid">
+          <div class="card">
+            <h3>10 con enfermedad</h3>
+            <div id="diseasePeople" class="people-grid"></div>
+          </div>
+          <div class="card">
+            <h3>90 sin enfermedad</h3>
+            <div id="healthyPeople" class="people-grid"></div>
+          </div>
+        </div>
+        <p id="peopleStatus" class="question" aria-live="polite">
+          Predice. ¿Una prueba puede señalar a alguien que está sano?
+        </p>
+        <p class="source">
+          Verde = enfermedad según la referencia. Gris = sin enfermedad. El
+          símbolo + o − indica el resultado de la prueba X. Datos simulados.
+        </p>
+      </section>
+      <section id="clinica" class="panel" role="tabpanel">
+        <h2>¿Qué dato te haría cambiar de opinión?</h2>
+        <div class="grid">
+          <div class="card">
+            <h3>Dolor torácico</h3>
+            <p>
+              Varón de 58 años con opresión torácica desde hace 30 minutos,
+              sudoración y náusea. Tiene antecedente de reflujo.
+            </p>
+            <p>
+              Un compañero propone «es la gastritis de siempre». ¿Qué peligro
+              ves en esa explicación?
+            </p>
+            <div class="exercise">
+              <label for="respuesta-torax"
+                >Tu hipótesis y el siguiente paso prioritario</label
+              ><textarea
+                class="response"
+                id="respuesta-torax"
+                name="respuesta-torax"
+                placeholder="Escribe tu hipótesis y el dato que la haría cambiar."
+              ></textarea>
+            </div>
+            <button data-answer="chestKey">Revelar otro dato</button>
+            <div id="chestKey" class="answer">
+              <p>
+                El primer ECG carece de cambios isquémicos. Esto mantiene
+                abierta la evaluación de un posible síndrome coronario agudo. La
+                prioridad es la valoración urgente, ECG temprano y evaluación
+                seriada según el protocolo clínico. Un ECG inicial normal puede
+                ser falso negativo.
+              </p>
+            </div>
+          </div>
+          <div class="card">
+            <h3>Diarrea y mareo</h3>
+            <p>
+              Mujer de 35 años con seis deposiciones líquidas, poca ingesta y
+              mareo al levantarse. «Tiene diarrea, así que está deshidratada»,
+              afirma alguien.
+            </p>
+            <p>
+              ¿Qué registrarías para contrastar esa conclusión y valorar
+              gravedad?
+            </p>
+            <div class="exercise">
+              <label for="respuesta-volumen"
+                >Qué datos buscarías y cómo valorarías gravedad</label
+              ><textarea
+                class="response"
+                id="respuesta-volumen"
+                name="respuesta-volumen"
+                placeholder="Escribe tu hipótesis y el dato que la haría cambiar."
+              ></textarea>
+            </div>
+            <button data-answer="volumeKey">Orientar la discusión</button>
+            <div id="volumeKey" class="answer">
+              <p>
+                Investiga ingesta, pérdidas y diuresis. Valora signos vitales,
+                perfusión y estado mental. El mareo apoya la sospecha en
+                contexto. El diagnóstico y la gravedad requieren integrar datos.
+                Una mucosa húmeda aislada no basta para excluir un déficit de
+                volumen.
+              </p>
+            </div>
+          </div>
+        </div>
+        <p>
+          En cada caso responde. ¿Qué sospecho? ¿Qué dato apoya mi hipótesis?
+          ¿Qué dato me falta? ¿Qué paso priorizo?
+        </p>
+        <p class="source">
+          Casos ficticios.
+          <a
+            href="../../post.html?slug=sindrome-coronario-agudo-dolor-toracico-ecg"
+            >Síndrome coronario agudo</a
+          >
+          ·
+          <a href="../../post.html?slug=hipovolemia-precision-semiotica"
+            >Hipovolemia</a
+          >
+          · <a href="../sesgos_de_la_mente.html">Sesgos de la mente</a>
+        </p>
+      </section>
+      <section id="caso" class="panel active" role="tabpanel">
+        <div class="grid">
+          <div>
+            <h2>¿Qué aporta el exudado?</h2>
+            <p>
+              Una mujer de 22 años consulta por dolor de garganta de dos días,
+              fiebre y ausencia de tos. Al examinarla observas exudado
+              amigdalino.
+            </p>
+            <p class="question accent">
+              ¿Qué observaste, qué hipótesis propones y qué dato buscarías
+              después?
+            </p>
+            <small
+              >Caso ficticio para discusión. Piensa individualmente durante un
+              minuto y conversa con tu pareja.</small
+            >
+          </div>
+          <div class="card">
+            <h3>De la observación a la inferencia</h3>
+            <p><b>Observación</b><br />Describe lo que puedes registrar.</p>
+            <p>
+              <b>Hipótesis</b><br />Propón una explicación que pueda
+              contrastarse.
+            </p>
+            <p>
+              <b>Contraste</b><br />Anticipa qué dato apoyaría o debilitaría la
+              explicación.
+            </p>
+          </div>
+        </div>
+        <div class="exercise">
+          <label for="respuesta-garganta"
+            >Tu razonamiento sobre la odinofagia</label
+          ><textarea
+            class="response"
+            id="respuesta-garganta"
+            name="respuesta-garganta"
+            placeholder="Escribe tu hipótesis y el dato que la haría cambiar."
+          ></textarea>
+        </div>
+        <div class="actions">
+          <button data-answer="casoClave">Mostrar orientación</button>
+        </div>
+        <div id="casoClave" class="answer">
+          <p>
+            «Exudado presente» es un hallazgo. La etiología estreptocócica es
+            una hipótesis. Otras causas pueden producir faringitis y exudado. La
+            historia y la exploración orientan la decisión de realizar pruebas
+            según el contexto.
+          </p>
+          <p>
+            Abducción propone la hipótesis; deducción deriva una predicción;
+            inducción estima patrones a partir de observaciones de una
+            población.
+          </p>
+        </div>
+        <p class="source">
+          Para profundizar.
+          <a
+            href="../../post.html?slug=faringitis-estreptococica-exudado-criterios-centor"
+            >Faringitis estreptocócica</a
+          >
+          ·
+          <a href="../fundamentos-semioticos.html">Fundamentos semióticos</a> ·
+          <a href="../razonamiento_clinico/index.html">Razonamiento clínico</a>.
+          Casos ficticios.
+        </p>
+      </section>
+      <section id="datos" class="panel" role="tabpanel">
+        <h2>Un paciente por fila, una variable por columna</h2>
+        <p>
+          Registra qué se midió, cómo y en qué unidad. Un resultado ausente
+          necesita su propio código.
+        </p>
+        <table>
+          <thead>
+            <tr>
+              <th>ID ficticio</th>
+              <th>Temperatura, °C</th>
+              <th>Exudado</th>
+              <th>Dolor, 0–10</th>
+              <th>Referencia</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>S01</td>
+              <td>38,6</td>
+              <td>Sí</td>
+              <td>7</td>
+              <td>Positiva</td>
+            </tr>
+            <tr>
+              <td>S02</td>
+              <td>37,1</td>
+              <td>No</td>
+              <td>3</td>
+              <td>Negativa</td>
+            </tr>
+            <tr>
+              <td>S03</td>
+              <td>Sin medir</td>
+              <td>Sí</td>
+              <td>5</td>
+              <td>Pendiente</td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="actions">
+          <button data-answer="datosClave">Clasificar las variables</button>
+        </div>
+        <div id="datosClave" class="answer">
+          <p>
+            Temperatura es cuantitativa continua. Exudado es cualitativa
+            dicotómica. La escala de dolor se tratará como ordinal en este
+            ejercicio. ID es una etiqueta. «Pendiente» y «sin medir» indican
+            datos faltantes.
+          </p>
+          <p>
+            Definir positivo como 1 y negativo como 0 no convierte la variable
+            en cuantitativa. Sustituir un resultado pendiente por negativo
+            altera los cálculos.
+          </p>
+        </div>
+        <p class="source">
+          Todos los registros de esta pantalla son simulados.
+        </p>
+      </section>
+      <section id="tabla" class="panel" role="tabpanel">
+        <h2>El denominador cambia la pregunta</h2>
+        <p>
+          Una prueba X se compara con un estándar de referencia en 100 personas.
+          Los cuatro conteos son simulados.
+        </p>
+        <table id="tableFixed">
+          <thead>
+            <tr>
+              <th>Prueba X</th>
+              <th>Enfermedad +</th>
+              <th>Enfermedad −</th>
+              <th>Total</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th>Positiva</th>
+              <td id="vp">8 VP</td>
+              <td id="fp">9 FP</td>
+              <td>17</td>
+            </tr>
+            <tr>
+              <th>Negativa</th>
+              <td id="fn">2 FN</td>
+              <td id="vn">81 VN</td>
+              <td>83</td>
+            </tr>
+            <tr>
+              <th>Total</th>
+              <td>10</td>
+              <td>90</td>
+              <td>100</td>
+            </tr>
+          </tbody>
+        </table>
+        <div class="actions">
+          <button data-metric="sens">Sensibilidad</button
+          ><button data-metric="esp">Especificidad</button
+          ><button data-metric="vpp">VPP</button
+          ><button data-metric="vpn">VPN</button
+          ><button id="clearMetric">Ocultar cálculo</button>
+        </div>
+        <p id="metricExplain" class="question" aria-live="polite">
+          Elige una medida después de calcularla con tu pareja.
+        </p>
+        <div class="exercise">
+          <h3>Comprueba tus cuatro conteos</h3>
+          <p>
+            Sin mirar la tabla, escribe cuántos corresponden a cada grupo entre
+            los 100 pacientes.
+          </p>
+          <div class="field-grid">
+            <label for="conteo-vp"
+              >Verdaderos positivos<input
+                id="conteo-vp"
+                name="conteo-vp"
+                type="number"
+                min="0"
+                max="100"
+                step="1"
+                inputmode="numeric" /></label
+            ><label for="conteo-fp"
+              >Falsos positivos<input
+                id="conteo-fp"
+                name="conteo-fp"
+                type="number"
+                min="0"
+                max="100"
+                step="1"
+                inputmode="numeric" /></label
+            ><label for="conteo-fn"
+              >Falsos negativos<input
+                id="conteo-fn"
+                name="conteo-fn"
+                type="number"
+                min="0"
+                max="100"
+                step="1"
+                inputmode="numeric" /></label
+            ><label for="conteo-vn"
+              >Verdaderos negativos<input
+                id="conteo-vn"
+                name="conteo-vn"
+                type="number"
+                min="0"
+                max="100"
+                step="1"
+                inputmode="numeric"
+            /></label>
+          </div>
+          <button id="checkCounts">Comprobar conteos</button>
+          <p id="countFeedback" class="feedback" role="status"></p>
+        </div>
+        <p class="source">
+          Ejemplo didáctico simulado. Estos valores no representan el
+          rendimiento de una prueba clínica real.
+        </p>
+      </section>
+      <section id="prevalencia" class="panel" role="tabpanel">
+        <h2>La misma prueba en dos poblaciones</h2>
+        <p>
+          Mantenemos sensibilidad de 80 % y especificidad de 90 %. Cambia la
+          prevalencia dentro de una población de 100 personas.
+        </p>
+        <label for="prev"
+          >Prevalencia <strong id="prevLabel">10 %</strong></label
+        ><input id="prev" type="range" min="10" max="80" step="10" value="10" />
+        <div class="actions">
+          <button id="ten">Comunidad · 10 %</button
+          ><button id="forty">Escenario · 40 %</button>
+        </div>
+        <div class="grid">
+          <div class="card">
+            <h3>Entre los positivos</h3>
+            <div class="bar">
+              <div class="tp" id="tpBar"></div>
+              <div class="fp" id="fpBar"></div>
+            </div>
+            <p>
+              <span id="tpText"></span> verdaderos positivos<br /><span
+                id="fpText"
+              ></span>
+              falsos positivos
+            </p>
+          </div>
+          <div class="card">
+            <h3>Los cuatro conteos</h3>
+            <p id="counts"></p>
+            <p id="natural"></p>
+          </div>
+        </div>
+        <div class="metrics">
+          <div class="metric">Sensibilidad<strong>80 %</strong></div>
+          <div class="metric">Especificidad<strong>90 %</strong></div>
+          <div class="metric">VPP<strong id="vppVal"></strong></div>
+          <div class="metric">VPN<strong id="vpnVal"></strong></div>
+        </div>
+        <p class="source">
+          Simulación con espectro y punto de corte constantes. Los conteos
+          representan frecuencias esperadas. En la práctica, el espectro clínico
+          puede cambiar el rendimiento de una prueba.
+        </p>
+      </section>
+      <section id="cierre" class="panel" role="tabpanel">
+        <h2>Explica lo que significa un positivo</h2>
+        <p class="question">
+          «La prueba tiene 80 % de sensibilidad, así que un resultado positivo
+          implica 80 % de probabilidad de enfermedad».
+        </p>
+        <p>
+          ¿Qué error hay en esa frase? Explica tu respuesta con los 17 positivos
+          de la tabla.
+        </p>
+        <div class="actions">
+          <button data-answer="salidaClave">Comprobar el razonamiento</button
+          ><button data-answer="lrClave">Ampliación · LR</button>
+        </div>
+        <div id="salidaClave" class="answer">
+          <p>
+            La sensibilidad parte de quienes tienen la enfermedad. La pregunta
+            por un resultado positivo parte de quienes dieron positivo. En el
+            ejemplo, 8 de 17 positivos tienen la enfermedad de referencia,
+            aproximadamente 47 %.
+          </p>
+          <p>
+            El dato que falta para interpretar el resultado individual incluye
+            la probabilidad previa en una población y un contexto comparables.
+          </p>
+        </div>
+        <div id="lrClave" class="answer">
+          <p>
+            En la simulación, LR+ = 0,80 / (1 − 0,90) = 8. LR− = (1 − 0,80) /
+            0,90 ≈ 0,22.
+          </p>
+          <p>
+            LR+ compara la frecuencia de un positivo en quienes tienen la
+            enfermedad con su frecuencia en quienes no la tienen. Para
+            convertirlo a probabilidad posterior se necesitan las odds previas.
+          </p>
+        </div>
+        <div class="exercise">
+          <label for="respuesta-salida"
+            >Tu explicación final en tres frases</label
+          ><textarea
+            class="response"
+            id="respuesta-salida"
+            name="respuesta-salida"
+            placeholder="Escribe tu hipótesis y el dato que la haría cambiar."
+          ></textarea>
+        </div>
+        <p>
+          Entrega de salida, en tres frases. Define el denominador de
+          sensibilidad, corrige la afirmación y menciona un límite de esta
+          simulación.
+        </p>
+        <p class="source">
+          <a href="hoja-trabajo.pdf">Descargar hoja de trabajo imprimible</a>
+        </p>
+      </section>
+
+      <section id="lecturas" class="panel" role="tabpanel">
+        <h2>Profundiza después de resolver el caso</h2>
+        <p>
+          Empieza por el módulo que responde a la pregunta que te quedó. Los
+          artículos clínicos muestran la evidencia y sus límites.
+        </p>
+        <div class="reading-links">
+          <a href="../fundamentos-semioticos.html"
+            ><strong>Del signo a la hipótesis</strong
+            ><span
+              >Fundamentos filosóficos y semióticos. Cómo interpretamos un
+              hallazgo.</span
+            ></a
+          >
+          <a href="../razonamiento_clinico/index.html"
+            ><strong>Cómo razonamos en clínica</strong
+            ><span
+              >Abducción, deducción e inducción en el módulo de razonamiento
+              clínico.</span
+            ></a
+          >
+          <a href="../cuantificando_incertidumbre/index.html"
+            ><strong>Qué tan informativo es el hallazgo</strong
+            ><span
+              >Sensibilidad, especificidad y cuantificación de la
+              incertidumbre.</span
+            ></a
+          >
+          <a href="../probabilidad_estadistica/index.html"
+            ><strong>Cómo cambia una probabilidad</strong
+            ><span
+              >Intuición bayesiana y efecto de la probabilidad previa.</span
+            ></a
+          >
+          <a href="../sesgos_de_la_mente.html"
+            ><strong>Por qué nos aferramos a una idea</strong
+            ><span>Anclaje y otros sesgos que aparecen en los casos.</span></a
+          >
+          <a href="../razonamiento_clinico/comunicacion_y_visualizacion.html"
+            ><strong>Cómo explicarlo al paciente</strong
+            ><span
+              >Comunicar incertidumbre con números y visualizaciones.</span
+            ></a
+          >
+        </div>
+        <div class="video-wrap">
+          <h3>Repasa contando pacientes</h3>
+          <p>
+            Microlección de 2 min 29 s. Narración sintética en español y datos
+            simulados.
+          </p>
+          <video
+            controls
+            preload="metadata"
+            aria-label="Microlección de conteo de pacientes"
+            poster="video-portada.png"
+          >
+            <source src="microleccion.mp4" type="video/mp4" />
+            <track
+              default
+              kind="captions"
+              src="microleccion.vtt"
+              srclang="es"
+              label="Español"
+            />
+            Tu navegador permite
+            <a href="microleccion.mp4">descargar el video</a>.
+          </video>
+          <p>
+            <a href="microleccion.mp4" download>Descargar video</a> ·
+            <a href="guion-video.txt">Leer la transcripción</a> ·
+            <a href="hoja-trabajo.pdf">Actividad imprimible</a>
+          </p>
+        </div>
+      </section>
+    </main>
+    <footer class="work-footer">
+      <button id="downloadAnswers">Descargar mis respuestas</button>
+      <p id="downloadStatus" role="status">
+        Tus respuestas permanecen en esta pestaña mientras esté abierta.
+        Descárgalas antes de salir. Para entregarlas, adjunta el archivo en la
+        tarea que indique tu docente.
+      </p>
+      <p>
+        <a href="../../medicina_y_datos.html#u1">Volver a la unidad 1</a> ·
+        <a href="https://classroom.google.com/c/ODgyOTUwMDI5NDc3"
+          >Aula en Classroom</a
+        >
+      </p>
+    </footer>
+    <script src="sesion.js" defer></script>
+  </body>
+</html>

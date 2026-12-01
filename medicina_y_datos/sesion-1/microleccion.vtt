@@ -1,0 +1,157 @@
+WEBVTT
+
+1
+00:00:00.100 --> 00:00:04.497
+Una paciente tiene dolor de garganta, fiebre y exudado.
+
+2
+00:00:04.447 --> 00:00:09.145
+Antes de ponerle un nombre a la enfermedad, separa dos cosas.
+
+3
+00:00:09.145 --> 00:00:12.658
+Lo que observaste y lo que estás interpretando.
+
+4
+00:00:12.658 --> 00:00:15.829
+El exudado orienta una hipótesis.
+
+5
+00:00:15.829 --> 00:00:19.605
+Pregúntate qué otro dato te haría cambiar de opinión.
+
+6
+00:00:19.756 --> 00:00:23.864
+Para entender una prueba, vamos a contar personas.
+
+7
+00:00:23.814 --> 00:00:28.459
+Estas cien fichas representan un estudio completamente simulado.
+
+8
+00:00:28.459 --> 00:00:33.959
+El estándar de referencia encuentra diez personas con enfermedad y noventa sin ella.
+
+9
+00:00:33.959 --> 00:00:37.945
+Todavía no hemos aplicado la prueba que queremos evaluar.
+
+10
+00:00:38.116 --> 00:00:40.842
+Aplicamos la prueba equis.
+
+11
+00:00:40.792 --> 00:00:46.411
+Entre los diez que tienen la enfermedad, ocho dan positivo y dos dan negativo.
+
+12
+00:00:46.411 --> 00:00:49.648
+La pregunta es cuántos enfermos detectó.
+
+13
+00:00:49.648 --> 00:00:51.503
+Ocho de diez.
+
+14
+00:00:51.503 --> 00:00:55.463
+A eso lo llamamos sensibilidad del ochenta por ciento.
+
+15
+00:00:55.463 --> 00:00:58.095
+Mira de qué grupo partimos.
+
+16
+00:00:58.252 --> 00:01:01.952
+Ahora mira a las noventa personas sin enfermedad.
+
+17
+00:01:01.902 --> 00:01:05.691
+Nueve dan positivo y ochenta y una dan negativo.
+
+18
+00:01:05.691 --> 00:01:09.047
+La prueba produce nueve falsas alarmas.
+
+19
+00:01:09.047 --> 00:01:15.244
+Dejar negativos a ochenta y uno de noventa equivale a una especificidad del noventa por ciento.
+
+20
+00:01:15.412 --> 00:01:18.086
+Junta todos los positivos.
+
+21
+00:01:18.036 --> 00:01:22.154
+Hay ocho personas con enfermedad y nueve sin enfermedad.
+
+22
+00:01:22.154 --> 00:01:24.667
+En total son diecisiete.
+
+23
+00:01:24.667 --> 00:01:29.246
+Solo ocho de esos diecisiete positivos tienen la enfermedad.
+
+24
+00:01:29.246 --> 00:01:33.194
+Ese porcentaje es aproximadamente cuarenta y siete.
+
+25
+00:01:33.194 --> 00:01:36.365
+Ahora preguntamos por los positivos.
+
+26
+00:01:36.365 --> 00:01:38.930
+Por eso el denominador cambió.
+
+27
+00:01:39.100 --> 00:01:42.905
+Probemos la misma prueba en otra población simulada.
+
+28
+00:01:42.855 --> 00:01:46.250
+Ahora cuarenta de cien tienen la enfermedad.
+
+29
+00:01:46.250 --> 00:01:52.776
+Detecta treinta y dos de esos cuarenta y produce seis falsas alarmas entre los sesenta restantes.
+
+30
+00:01:52.776 --> 00:01:55.474
+Hay treinta y ocho positivos.
+
+31
+00:01:55.474 --> 00:01:58.237
+Treinta y dos tienen enfermedad.
+
+32
+00:01:58.237 --> 00:02:03.737
+El valor predictivo positivo sube a aproximadamente ochenta y cuatro por ciento.
+
+33
+00:02:03.892 --> 00:02:06.237
+Vuelve al dolor torácico.
+
+34
+00:02:06.187 --> 00:02:10.160
+Un resultado inicial negativo puede omitir un caso.
+
+35
+00:02:10.160 --> 00:02:12.121
+Vuelve al exudado.
+
+36
+00:02:12.121 --> 00:02:17.003
+Un hallazgo positivo puede aparecer sin la enfermedad que sospechas.
+
+37
+00:02:17.003 --> 00:02:22.345
+La tarea clínica es integrar el contexto y las consecuencias de equivocarse.
+
+38
+00:02:22.345 --> 00:02:26.331
+Primero explica tu decisión con personas y hallazgos.
+
+39
+00:02:26.331 --> 00:02:28.871
+Después escribe la fórmula.
