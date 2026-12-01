@@ -40,6 +40,7 @@ class Sesion(_Base):
     tema: Texto
     condiciones: list[HmId]
     recursos: list[Texto]
+    actividad: Texto | None = None
     evaluacion: Literal["sumativa_1", "sumativa_final"] | None = None
 
 

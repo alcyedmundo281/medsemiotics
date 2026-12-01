@@ -31,6 +31,8 @@ def construir(plan: Plan, slugs: dict[str, str]) -> dict[str, Any]:
     temas = []
     for s in plan.sesiones:
         enlaces = [base + r for r in s.recursos]
+        if s.actividad:
+            enlaces.insert(0, base + s.actividad)
         enlaces += [f"{base}post.html?slug={slugs[c]}" for c in s.condiciones]
         temas.append(
             {

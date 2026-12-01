@@ -46,6 +46,8 @@ def errores(plan: Plan, raiz: Path, condiciones_publicadas: set[str]) -> list[st
         fallos += [
             f"Sesión {s.n}: recurso inexistente {r}" for r in s.recursos if not (raiz / r).exists()
         ]
+        if s.actividad and not (raiz / s.actividad).is_file():
+            fallos.append(f"Sesión {s.n}: actividad inexistente {s.actividad}")
     if sum(c.peso for c in plan.componentes) != 100:
         fallos.append("Las ponderaciones no suman 100.")
     formativa = sum(c.peso for c in plan.componentes if c.id == "formativa")

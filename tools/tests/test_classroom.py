@@ -6,6 +6,7 @@ from casos.articulo import leer_articulos
 from casos.compilar import RAIZ, Rutas
 from classroom.__main__ import CURSO, SILABO
 from classroom.plan import construir
+from classroom.portal import generar
 from classroom.validar import cargar, contraste_silabo, errores
 
 
@@ -13,6 +14,33 @@ def test_plan_real_es_coherente() -> None:
     plan = cargar(CURSO)
     articulos = leer_articulos(Rutas(RAIZ).posts)
     assert errores(plan, RAIZ, set(articulos)) == []
+
+
+def test_actividad_se_conserva_al_regenerar_portal_y_plan() -> None:
+    plan = cargar(CURSO)
+    articulos = leer_articulos(Rutas(RAIZ).posts)
+    actividad = plan.sesiones[0].actividad
+    assert actividad == "medicina_y_datos/sesion-1/index.html"
+    html = generar(plan, RAIZ, articulos)
+    assert f'href="{actividad}"' in html
+    assert "Abrir actividad de la sesión 1" in html
+    ops = construir(plan, {key: value.slug for key, value in articulos.items()})
+    assert ops["topics"][0]["materiales"][0]["link"]["url"] == plan.curso.base_url + actividad
+    assert plan.sesiones[1].actividad is None
+
+
+def test_detecta_actividad_inexistente() -> None:
+    plan = cargar(CURSO)
+    roto = plan.model_copy(
+        update={
+            "sesiones": [
+                plan.sesiones[0].model_copy(update={"actividad": "no-existe.html"}),
+                *plan.sesiones[1:],
+            ]
+        }
+    )
+    articulos = leer_articulos(Rutas(RAIZ).posts)
+    assert "Sesión 1: actividad inexistente no-existe.html" in errores(roto, RAIZ, set(articulos))
 
 
 def test_plan_detecta_fecha_fuera_de_miercoles() -> None:

@@ -91,6 +91,14 @@ def _tarjeta(plan: Plan, s: Sesion, raiz: Path, articulos: dict[str, Articulo]) 
     cuerpo = "".join(f'<li class="mt-1">{e}</li>' for e in enlaces) or (
         '<li class="mt-1 text-sm text-gray-400">Recursos en Classroom.</li>'
     )
+    actividad = (
+        f'<p class="my-4"><a href="{escape(s.actividad)}" '
+        'class="inline-flex items-center rounded-lg bg-indigo-700 px-4 py-3 '
+        'text-white font-semibold hover:bg-indigo-800">'
+        f"Abrir actividad de la sesión {s.n}</a></p>"
+        if s.actividad
+        else ""
+    )
     return f"""
         <article id="sesion-{s.n}" class="bg-white p-6 rounded-xl shadow-lg border border-gray-200">
           <div class="flex items-baseline justify-between mb-2">
@@ -98,7 +106,7 @@ def _tarjeta(plan: Plan, s: Sesion, raiz: Path, articulos: dict[str, Articulo]) 
             <time datetime="{s.fecha.isoformat()}" class="text-sm text-gray-500">{_fecha(s)}</time>
           </div>
           <h3 class="text-xl font-bold text-gray-800 mb-3">{escape(s.tema)}</h3>
-          <div>{chips}</div>
+          <div>{chips}</div>{actividad}
           <p class="text-xs font-semibold text-gray-400 uppercase tracking-wider mt-2">Estudio individual</p>
           <ul>{cuerpo}</ul>
         </article>"""

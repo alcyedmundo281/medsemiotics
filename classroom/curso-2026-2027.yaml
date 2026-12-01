@@ -21,7 +21,7 @@ unidades:
 
 # Recursos: rutas relativas del sitio. Los artículos del blog entran por `condiciones`.
 sesiones:
-  - {n: 1, fecha: "2026-11-11", unidad: U1, tema: "El razonamiento clínico como inferencia: abducción, deducción, inducción", condiciones: [], recursos: [medicina_y_datos/fundamentos-semioticos.html, medicina_y_datos/razonamiento_clinico/index.html]}
+  - {n: 1, fecha: "2026-11-11", unidad: U1, tema: "El razonamiento clínico como inferencia: abducción, deducción, inducción", condiciones: [], recursos: [medicina_y_datos/fundamentos-semioticos.html, medicina_y_datos/razonamiento_clinico/index.html], actividad: medicina_y_datos/sesion-1/index.html}
   - {n: 2, fecha: "2026-11-18", unidad: U1, tema: "Datos clínicos: variables, bases relacionales, ENSANUT, MIMIC-IV, desidentificación y ética", condiciones: [], recursos: [medicina_y_datos/codigo_estadistico/index.html, medicina_y_datos/estadisticos_descubiertos/index.html]}
   - {n: 3, fecha: "2026-11-25", unidad: U1, tema: "Tabla 2×2: sensibilidad, especificidad, VPP y VPN", condiciones: ["HM:6009"], recursos: [medicina_y_datos/cuantificando_incertidumbre/index.html]}
   - {n: 4, fecha: "2026-12-02", unidad: U1, tema: "De sens/esp a LR+ y LR−", condiciones: ["HM:6007"], recursos: [medicina_y_datos/cuantificando_incertidumbre/index.html]}

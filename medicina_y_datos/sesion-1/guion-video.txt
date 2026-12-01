@@ -1,0 +1,20 @@
+¿Un hallazgo confirma un diagnóstico?
+Una paciente tiene dolor de garganta, fiebre y exudado. Antes de ponerle un nombre a la enfermedad, separa dos cosas. Lo que observaste y lo que estás interpretando. El exudado orienta una hipótesis. Pregúntate qué otro dato te haría cambiar de opinión.
+
+Cuenta cien pacientes
+Para entender una prueba, vamos a contar personas. Estas cien fichas representan un estudio completamente simulado. El estándar de referencia encuentra diez personas con enfermedad y noventa sin ella. Todavía no hemos aplicado la prueba que queremos evaluar.
+
+La prueba detecta ocho de diez
+Aplicamos la prueba equis. Entre los diez que tienen la enfermedad, ocho dan positivo y dos dan negativo. La pregunta es cuántos enfermos detectó. Ocho de diez. A eso lo llamamos sensibilidad del ochenta por ciento. Mira de qué grupo partimos.
+
+También hay falsas alarmas
+Ahora mira a las noventa personas sin enfermedad. Nueve dan positivo y ochenta y una dan negativo. La prueba produce nueve falsas alarmas. Dejar negativos a ochenta y uno de noventa equivale a una especificidad del noventa por ciento.
+
+¿Qué significa un positivo?
+Junta todos los positivos. Hay ocho personas con enfermedad y nueve sin enfermedad. En total son diecisiete. Solo ocho de esos diecisiete positivos tienen la enfermedad. Ese porcentaje es aproximadamente cuarenta y siete. Ahora preguntamos por los positivos. Por eso el denominador cambió.
+
+El contexto cambia la interpretación
+Probemos la misma prueba en otra población simulada. Ahora cuarenta de cien tienen la enfermedad. Detecta treinta y dos de esos cuarenta y produce seis falsas alarmas entre los sesenta restantes. Hay treinta y ocho positivos. Treinta y dos tienen enfermedad. El valor predictivo positivo sube a aproximadamente ochenta y cuatro por ciento.
+
+Vuelve al paciente
+Vuelve al dolor torácico. Un resultado inicial negativo puede omitir un caso. Vuelve al exudado. Un hallazgo positivo puede aparecer sin la enfermedad que sospechas. La tarea clínica es integrar el contexto y las consecuencias de equivocarse. Primero explica tu decisión con personas y hallazgos. Después escribe la fórmula.
