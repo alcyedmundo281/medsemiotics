@@ -24,6 +24,9 @@ def test_actividad_se_conserva_al_regenerar_portal_y_plan() -> None:
     html = generar(plan, RAIZ, articulos)
     assert f'href="{actividad}"' in html
     assert "Abrir actividad de la sesión 1" in html
+    assert 'class="fas fa-play-circle mr-2" aria-hidden="true"' in html
+    css = (RAIZ / "assets" / "tailwind.css").read_text(encoding="utf-8")
+    assert ".bg-indigo-700" in css
     ops = construir(plan, {key: value.slug for key, value in articulos.items()})
     assert ops["topics"][0]["materiales"][0]["link"]["url"] == plan.curso.base_url + actividad
     assert plan.sesiones[1].actividad is None

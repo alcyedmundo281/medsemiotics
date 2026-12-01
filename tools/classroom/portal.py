@@ -95,7 +95,8 @@ def _tarjeta(plan: Plan, s: Sesion, raiz: Path, articulos: dict[str, Articulo]) 
         f'<p class="my-4"><a href="{escape(s.actividad)}" '
         'class="inline-flex items-center rounded-lg bg-indigo-700 px-4 py-3 '
         'text-white font-semibold hover:bg-indigo-800">'
-        f"Abrir actividad de la sesión {s.n}</a></p>"
+        '<i class="fas fa-play-circle mr-2" aria-hidden="true"></i>'
+        f"<span>Abrir actividad de la sesión {s.n}</span></a></p>"
         if s.actividad
         else ""
     )
