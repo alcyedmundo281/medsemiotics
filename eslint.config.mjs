@@ -27,6 +27,12 @@ export default [
       'medicina_y_datos/estadisticos_descubiertos/assets/',
       '**/.venv/',
       '**/Whatsapp/',
+      // .claude/ holds local tooling state, including worktrees: each one is a
+      // second checkout of this same repository. Linting them reports the
+      // vendored libraries again under paths the entries above do not match,
+      // so `npm run gates` failed locally over files outside the change under
+      // review. The real sources are linted once, from the repository root.
+      '.claude/',
     ],
   },
   ...compat.extends('eslint:recommended'),
