@@ -1,0 +1,862 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Sesión 2 · De la fila al dato clínico | Powersemiotics</title>
+    <meta
+      name="description"
+      content="Taller clínico de Medicina y Ciencia. Clasifica variables, ordena una base, une tablas por su clave y comprueba cuánto reidentifica una muestra anonimizada."
+    />
+    <link
+      rel="canonical"
+      href="https://powersemiotics.com/medsemiotics/medicina_y_datos/sesion-2/"
+    />
+    <link rel="stylesheet" href="sesion.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#actividad">Ir a la actividad</a>
+    <header>
+      <div class="tag">MEDICINA Y CIENCIA · SESIÓN 2</div>
+      <a class="back-link" href="../../medicina_y_datos.html#sesion-2"
+        >Medicina y Ciencia</a
+      >
+      <h1>De la fila al dato clínico</h1>
+      <p>Lee la base antes de calcular con ella. Una fila es una decisión.</p>
+      <p class="muted">Taller guiado de 90 minutos · Unidad 1</p>
+      <nav role="tablist" aria-label="Momentos del taller">
+        <button role="tab" aria-selected="true" data-panel="caso">Caso</button
+        ><button role="tab" aria-selected="false" data-panel="variables">
+          Tipos de variable</button
+        ><button role="tab" aria-selected="false" data-panel="orden">
+          Una fila, un paciente</button
+        ><button role="tab" aria-selected="false" data-panel="relacional">
+          Tablas unidas</button
+        ><button role="tab" aria-selected="false" data-panel="fuentes">
+          ENSANUT y MIMIC-IV</button
+        ><button role="tab" aria-selected="false" data-panel="privacidad">
+          Desidentificación</button
+        ><button role="tab" aria-selected="false" data-panel="cierre">
+          Cierre</button
+        ><button role="tab" aria-selected="false" data-panel="lecturas">
+          Lecturas y repaso
+        </button>
+      </nav>
+    </header>
+    <main id="actividad">
+      <noscript
+        ><p>
+          Activa JavaScript para usar las fichas, las uniones y el cálculo de
+          reidentificación. El texto de cada momento se puede leer sin
+          JavaScript.
+        </p></noscript
+      >
+      <section id="caso" class="panel active" role="tabpanel">
+        <div class="grid">
+          <div>
+            <h2>«Dime la prevalencia de hipertensión en Chimborazo»</h2>
+            <p>
+              Un colega te envía la muestra anonimizada del proyecto de
+              Chimborazo: 20 filas, siete columnas, sin nombres. Te pide una
+              cifra para una diapositiva de mañana.
+            </p>
+            <p class="question accent">
+              ¿Qué representa una fila y qué necesitas saber antes de dar esa
+              cifra?
+            </p>
+            <small
+              >Trabaja un minuto en silencio y después contrasta con tu
+              pareja.</small
+            >
+          </div>
+          <div class="card">
+            <h3>Las primeras filas</h3>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>ID_Paciente</th>
+                    <th>Edad</th>
+                    <th>Género</th>
+                    <th>Hipertensión</th>
+                    <th>Zona</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>CH-001</td>
+                    <td>68</td>
+                    <td>Masculino</td>
+                    <td>Sí</td>
+                    <td>Rural</td>
+                  </tr>
+                  <tr>
+                    <td>CH-002</td>
+                    <td>45</td>
+                    <td>Femenino</td>
+                    <td>No</td>
+                    <td>Rural</td>
+                  </tr>
+                  <tr>
+                    <td>CH-003</td>
+                    <td>22</td>
+                    <td>Masculino</td>
+                    <td>No</td>
+                    <td>Urbano</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="source">
+              Muestra docente anonimizada, ya publicada en el sitio. Las
+              columnas Diabetes y Obesidad aparecen en la tabla completa.
+            </p>
+          </div>
+        </div>
+        <div class="exercise">
+          <label for="respuesta-caso"
+            >Qué es una fila en esta base y qué te falta para responder</label
+          ><textarea
+            class="response"
+            id="respuesta-caso"
+            name="respuesta-caso"
+            placeholder="Escribe qué unidad representa una fila y qué dato te falta."
+          ></textarea>
+        </div>
+        <div class="actions">
+          <button data-answer="casoClave">Mostrar orientación</button>
+        </div>
+        <div id="casoClave" class="answer">
+          <p>
+            Una fila es una persona registrada en esta muestra, no una consulta
+            ni un año de seguimiento. En las 20 filas hay 11 con hipertensión
+            registrada: eso es 55 % <b>de la muestra</b>, no de la provincia.
+          </p>
+          <p>
+            Para hablar de prevalencia hacen falta tres cosas que la tabla no
+            dice: a qué población se refiere, en qué momento se midió y con qué
+            criterio se definió «hipertensión». Un autoinforme, un diagnóstico
+            previo en la historia y una medición estandarizada no producen la
+            misma cifra.
+          </p>
+          <p>
+            Falta también cómo se seleccionaron estas 20 personas. Sin diseño
+            muestral conocido no hay inferencia a Chimborazo, por correcto que
+            sea el cálculo.
+          </p>
+        </div>
+        <p class="source">
+          <a
+            href="../estadisticos_descubiertos/muestra-base-datos-anonimizada-chimborazo.html"
+            >Ver la muestra completa</a
+          >
+          ·
+          <a
+            href="../estadisticos_descubiertos/muestra-base-datos-anonimizada-chimborazo.csv"
+            >Descargar el CSV</a
+          >
+          · <a href="../codigo_estadistico/index.html">Laboratorio de Código</a>
+        </p>
+      </section>
+      <section id="variables" class="panel" role="tabpanel">
+        <h2>Cada columna tiene un tipo y un criterio</h2>
+        <p>
+          Clasifica las siete columnas de la muestra. El tipo decide qué
+          estadístico tiene sentido y qué gráfico no engaña.
+        </p>
+        <div class="var-grid" id="varGrid"></div>
+        <div class="actions">
+          <button id="checkVars">Comprobar la clasificación</button
+          ><button data-answer="variablesClave">Mostrar el criterio</button>
+        </div>
+        <p id="varFeedback" class="feedback" role="status"></p>
+        <div id="variablesClave" class="answer">
+          <p>
+            <b>ID_Paciente</b> es una etiqueta: ordena y localiza, no se
+            promedia. <b>Edad</b> admite orden y distancia; el tiempo es
+            continuo y aquí está discretizado en años cumplidos. <b>Género</b> y
+            <b>Zona</b> son cualitativas con dos categorías registradas en esta
+            muestra. <b>Hipertensión</b>, <b>Diabetes</b> y <b>Obesidad</b> son
+            dicotómicas.
+          </p>
+          <p>
+            Codificar Sí como 1 y No como 0 no convierte la variable en
+            cuantitativa. La «media» de esa columna es una proporción: 0,55 se
+            lee como 55 % de la muestra, no como un valor medio de hipertensión.
+          </p>
+          <p>
+            En esta base no hay ninguna columna ordinal ni ninguna fecha. Esa
+            ausencia también es información: sin fecha no se puede hablar de
+            incidencia, y sin unidad ni criterio de medición no se puede
+            comparar con otra base.
+          </p>
+        </div>
+        <p class="source">
+          Una variable ordinal (por ejemplo un estadio) tiene orden sin
+          distancia constante entre categorías: la mediana la describe mejor que
+          la media.
+        </p>
+      </section>
+      <section id="orden" class="panel" role="tabpanel">
+        <h2>Un paciente por fila, una variable por columna</h2>
+        <p>
+          Así llega la hoja de cálculo de un proyecto real. Encuentra los cuatro
+          problemas antes de pulsar el botón.
+        </p>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Paciente</th>
+                <th>Edad</th>
+                <th>Presión</th>
+                <th>Glucosa</th>
+                <th>Observación</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>CH-021</td>
+                <td>68 años</td>
+                <td>140/90</td>
+                <td>112 mg/dl</td>
+                <td>control marzo</td>
+              </tr>
+              <tr>
+                <td>CH-021</td>
+                <td>68</td>
+                <td>132/84</td>
+                <td>NA</td>
+                <td>control junio</td>
+              </tr>
+              <tr>
+                <td>CH-022</td>
+                <td>sesenta y cinco</td>
+                <td>150 / 95</td>
+                <td>no se midió</td>
+                <td></td>
+              </tr>
+              <tr>
+                <td>CH-023</td>
+                <td>41</td>
+                <td>118/76</td>
+                <td>0</td>
+                <td>ayuno dudoso</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="actions">
+          <button data-answer="ordenClave">Ver los cuatro problemas</button
+          ><button id="toggleTidy" aria-pressed="false">
+            Ver la versión ordenada
+          </button>
+        </div>
+        <div id="ordenClave" class="answer">
+          <p>
+            <b>1. La unidad cambia de fila en fila.</b> CH-021 aparece dos
+            veces: hay personas y hay consultas mezcladas. Contar filas cuenta
+            visitas, no pacientes.
+          </p>
+          <p>
+            <b>2. Una celda guarda dos variables.</b> «140/90» son sistólica y
+            diastólica. Ninguna de las dos se puede ordenar ni promediar
+            mientras vivan juntas.
+          </p>
+          <p>
+            <b>3. El valor arrastra texto y unidades.</b> «68 años», «sesenta y
+            cinco» y «112 mg/dl» obligan a limpiar antes de calcular. La unidad
+            pertenece al nombre de la columna.
+          </p>
+          <p>
+            <b>4. Lo ausente está codificado de cuatro maneras.</b> «NA», «no se
+            midió», la celda vacía y un 0 que probablemente no es una glucosa de
+            0. El cero silencioso es el más peligroso: entra en la media sin
+            avisar.
+          </p>
+        </div>
+        <div class="table-wrap" id="tidyWrap" hidden>
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>id_paciente</th>
+                <th>consulta</th>
+                <th>edad_anios</th>
+                <th>pas_mmhg</th>
+                <th>pad_mmhg</th>
+                <th>glucosa_mg_dl</th>
+                <th>glucosa_estado</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>CH-021</td>
+                <td>1</td>
+                <td>68</td>
+                <td>140</td>
+                <td>90</td>
+                <td>112</td>
+                <td>medida</td>
+              </tr>
+              <tr>
+                <td>CH-021</td>
+                <td>2</td>
+                <td>68</td>
+                <td>132</td>
+                <td>84</td>
+                <td></td>
+                <td>no medida</td>
+              </tr>
+              <tr>
+                <td>CH-022</td>
+                <td>1</td>
+                <td>65</td>
+                <td>150</td>
+                <td>95</td>
+                <td></td>
+                <td>no medida</td>
+              </tr>
+              <tr>
+                <td>CH-023</td>
+                <td>1</td>
+                <td>41</td>
+                <td>118</td>
+                <td>76</td>
+                <td></td>
+                <td>dato dudoso</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="exercise">
+          <label for="respuesta-orden"
+            >Qué corregirías primero y qué decisión clínica depende de esa
+            corrección</label
+          ><textarea
+            class="response"
+            id="respuesta-orden"
+            name="respuesta-orden"
+            placeholder="Escribe la corrección que harías primero y por qué."
+          ></textarea>
+        </div>
+        <p class="source">
+          Registros ficticios creados para este ejercicio. La versión ordenada
+          separa el estado del valor: una columna dice cuánto, la otra dice si
+          se midió.
+        </p>
+      </section>
+      <section id="relacional" class="panel" role="tabpanel">
+        <h2>Una base de datos no es una tabla</h2>
+        <p>
+          Tres tablas comparten la clave <code>id_paciente</code>. Cada una
+          tiene su propia unidad: personas, consultas y resultados de
+          laboratorio.
+        </p>
+        <div class="mini-tables">
+          <div class="card">
+            <h3>pacientes</h3>
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>id_paciente</th>
+                  <th>hta</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td class="key">CH-001</td>
+                  <td>Sí</td>
+                </tr>
+                <tr>
+                  <td class="key">CH-002</td>
+                  <td>No</td>
+                </tr>
+                <tr>
+                  <td class="key">CH-003</td>
+                  <td>No</td>
+                </tr>
+                <tr>
+                  <td class="key">CH-004</td>
+                  <td>Sí</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="card">
+            <h3>consultas</h3>
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>id_consulta</th>
+                  <th>id_paciente</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>C1</td>
+                  <td class="key">CH-001</td>
+                </tr>
+                <tr>
+                  <td>C2</td>
+                  <td class="key">CH-001</td>
+                </tr>
+                <tr>
+                  <td>C3</td>
+                  <td class="key">CH-002</td>
+                </tr>
+                <tr>
+                  <td>C4</td>
+                  <td class="key">CH-003</td>
+                </tr>
+                <tr>
+                  <td>C5</td>
+                  <td class="key">CH-003</td>
+                </tr>
+                <tr>
+                  <td>C6</td>
+                  <td class="key">CH-003</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="card">
+            <h3>laboratorio</h3>
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>id_consulta</th>
+                  <th>glucosa</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>C1</td>
+                  <td>112</td>
+                </tr>
+                <tr>
+                  <td>C4</td>
+                  <td>98</td>
+                </tr>
+                <tr>
+                  <td>C6</td>
+                  <td>141</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <div class="actions">
+          <button data-join="interna">Unión interna</button
+          ><button data-join="izquierda">Unión con todos los pacientes</button
+          ><button id="clearJoin">Ocultar la unión</button>
+        </div>
+        <p id="joinExplain" class="question" aria-live="polite">
+          Antes de unir: ¿cuántas filas crees que tendrá el resultado?
+        </p>
+        <div class="table-wrap" id="joinWrap" hidden>
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>id_paciente</th>
+                <th>hta</th>
+                <th>id_consulta</th>
+              </tr>
+            </thead>
+            <tbody id="joinBody"></tbody>
+          </table>
+        </div>
+        <div class="exercise">
+          <h3>Comprueba antes de mirar</h3>
+          <div class="field-grid">
+            <label for="conteo-filas"
+              >Filas de la unión interna<input
+                id="conteo-filas"
+                name="conteo-filas"
+                type="number"
+                min="0"
+                max="30"
+                step="1"
+                inputmode="numeric" /></label
+            ><label for="conteo-pacientes"
+              >Pacientes distintos en ella<input
+                id="conteo-pacientes"
+                name="conteo-pacientes"
+                type="number"
+                min="0"
+                max="10"
+                step="1"
+                inputmode="numeric" /></label
+            ><label for="conteo-fuera"
+              >Pacientes que quedan fuera<input
+                id="conteo-fuera"
+                name="conteo-fuera"
+                type="number"
+                min="0"
+                max="10"
+                step="1"
+                inputmode="numeric" /></label
+            ><label for="conteo-prev"
+              >Filas con hipertensión<input
+                id="conteo-prev"
+                name="conteo-prev"
+                type="number"
+                min="0"
+                max="30"
+                step="1"
+                inputmode="numeric"
+            /></label>
+          </div>
+          <button id="checkJoin">Comprobar</button>
+          <p id="joinFeedback" class="feedback" role="status"></p>
+        </div>
+        <div class="actions">
+          <button data-answer="relacionalClave">
+            Qué cambia en la prevalencia
+          </button>
+        </div>
+        <div id="relacionalClave" class="answer">
+          <p>
+            Contando personas, 2 de 4 tienen hipertensión: 50 %. Contando las
+            seis filas de la unión interna, 2 de 6: 33 %. El mismo dato, dos
+            cifras, porque la unión 1:N duplicó a quien consultó más veces.
+          </p>
+          <p>
+            CH-004 no tiene consultas y desaparece por completo de la unión
+            interna. Es un sesgo de selección que no deja rastro en el
+            resultado: nadie ve la fila que falta.
+          </p>
+          <p>
+            Antes de calcular una proporción, declara el denominador: personas,
+            consultas o determinaciones. La clave te dice cuál es la unidad de
+            cada tabla.
+          </p>
+        </div>
+        <p class="source">
+          Tablas ficticias construidas para el ejercicio, con los códigos de la
+          muestra docente.
+        </p>
+      </section>
+      <section id="fuentes" class="panel" role="tabpanel">
+        <h2>Qué puede responder cada fuente</h2>
+        <p>
+          Tres orígenes de datos clínicos con diseños distintos. El diseño, no
+          el tamaño, decide qué pregunta admite cada uno.
+        </p>
+        <div class="table-wrap">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Fuente</th>
+                <th>Qué es</th>
+                <th>Permite</th>
+                <th>No permite</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>ENSANUT</td>
+                <td>
+                  Encuesta nacional de salud y nutrición del Ecuador, con diseño
+                  muestral probabilístico y factores de expansión
+                </td>
+                <td>
+                  Estimar proporciones poblacionales con su incertidumbre,
+                  usando los pesos del diseño
+                </td>
+                <td>
+                  Seguir a una persona hora a hora ni reconstruir su evolución
+                  hospitalaria
+                </td>
+              </tr>
+              <tr>
+                <td>MIMIC-IV</td>
+                <td>
+                  Base pública de cuidados críticos de un hospital
+                  estadounidense, con registros electrónicos de alta frecuencia
+                </td>
+                <td>
+                  Estudiar trayectorias dentro de la unidad: signos, fármacos y
+                  laboratorio a lo largo del ingreso
+                </td>
+                <td>
+                  Representar a la población general ni a otro sistema de salud
+                </td>
+              </tr>
+              <tr>
+                <td>Muestra de Chimborazo</td>
+                <td>
+                  Veinte filas anonimizadas, publicadas con fines docentes, sin
+                  diseño muestral descrito
+                </td>
+                <td>Describir la propia muestra y practicar el análisis</td>
+                <td>Estimar la prevalencia de la provincia</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <h3>¿Con cuál responderías?</h3>
+        <div id="sourceQuiz"></div>
+        <p id="sourceFeedback" class="feedback" role="status"></p>
+        <p class="source">
+          Comprueba el diseño, el acceso y la documentación de cada fuente en su
+          publicación oficial antes de usarla en un trabajo. MIMIC-IV exige
+          credencial y formación en protección de participantes, y está
+          desidentificada con desplazamiento de fechas.
+        </p>
+      </section>
+      <section id="privacidad" class="panel" role="tabpanel">
+        <h2>Quitar el nombre no es anonimizar</h2>
+        <p>
+          La muestra no tiene nombres ni cédulas. Marca lo que un conocido del
+          paciente podría saber y mira cuántas de las 20 filas quedan solas.
+        </p>
+        <div class="toggles" role="group" aria-label="Datos que alguien conoce">
+          <button data-qi="Edad" aria-pressed="true">Edad</button
+          ><button data-qi="Género" aria-pressed="true">Género</button
+          ><button data-qi="Zona" aria-pressed="true">Zona</button>
+        </div>
+        <label for="banda"
+          >Agrupación de la edad <strong id="bandaLabel">exacta</strong></label
+        ><input id="banda" type="range" min="1" max="4" step="1" value="1" />
+        <div class="metrics">
+          <div class="metric">Combinaciones<strong id="mGrupos"></strong></div>
+          <div class="metric">Grupo más pequeño<strong id="mK"></strong></div>
+          <div class="metric">Filas únicas<strong id="mUnicas"></strong></div>
+          <div class="metric">
+            Filas en riesgo<strong id="mRiesgo"></strong>
+          </div>
+        </div>
+        <p id="qiExplain" class="question" aria-live="polite"></p>
+        <div class="table-wrap">
+          <table class="data-table" id="qiTable">
+            <thead>
+              <tr>
+                <th>ID</th>
+                <th>Edad</th>
+                <th>Género</th>
+                <th>Zona</th>
+                <th>HTA</th>
+                <th>Diabetes</th>
+                <th>Obesidad</th>
+              </tr>
+            </thead>
+            <tbody id="qiBody"></tbody>
+          </table>
+        </div>
+        <div class="actions">
+          <button data-answer="privacidadClave">Qué enseña el ejercicio</button>
+        </div>
+        <div id="privacidadClave" class="answer">
+          <p>
+            Hay identificadores directos (nombre, cédula, número de historia,
+            teléfono, dirección) y cuasi-identificadores: edad, género, zona,
+            fecha de consulta, un diagnóstico infrecuente. Los primeros se
+            quitan; los segundos reidentifican al combinarse.
+          </p>
+          <p>
+            Con género y zona, el grupo más pequeño tiene cuatro personas y
+            ninguna fila queda sola. Al añadir la edad exacta, las 20 filas son
+            únicas: cualquiera que conozca la edad y la zona de un vecino sabe
+            qué fila es la suya, y con ella sus tres diagnósticos.
+          </p>
+          <p>
+            Agrupar la edad en decenios deja 9 filas solas; en bandas de veinte
+            años, 5. Generalizar reduce el riesgo y también la información: esa
+            tensión se decide, no se improvisa. La idea mínima es el
+            k-anonimato: ninguna combinación publicada debería identificar a
+            menos de k personas.
+          </p>
+        </div>
+        <h3>¿Se puede?</h3>
+        <div class="scenarios">
+          <div class="card">
+            <p>
+              Un compañero te pide la base del proyecto por mensajería para
+              «mirarla en casa».
+            </p>
+            <button data-answer="esc1">Resolver</button>
+            <div id="esc1" class="answer">
+              <p>
+                Compartir una base de personas fuera del marco autorizado hace
+                imposible saber cuántas copias existen. Para la clase se usa el
+                archivo docente, anonimizado y ya publicado; la base del
+                proyecto se consulta donde el proyecto la guarda.
+              </p>
+            </div>
+          </div>
+          <div class="card">
+            <p>
+              Pegas la base completa en un chatbot público para que «haga el
+              análisis».
+            </p>
+            <button data-answer="esc2">Resolver</button>
+            <div id="esc2" class="answer">
+              <p>
+                Es una transferencia de datos a un tercero. Con datos de
+                personas identificables no se hace sin base legal y sin saber
+                qué ocurre con lo enviado. Con la muestra docente, que es
+                pública y anonimizada, el riesgo es otro: declara qué
+                herramienta usaste, porque su resultado necesita verificación.
+              </p>
+            </div>
+          </div>
+          <div class="card">
+            <p>
+              En tu informe publicas una tabla cruzada donde una celda tiene un
+              solo paciente.
+            </p>
+            <button data-answer="esc3">Resolver</button>
+            <div id="esc3" class="answer">
+              <p>
+                Una celda de uno es una persona señalada para quien la conozca.
+                Agrupa categorías o suprime las celdas pequeñas, y dilo en el
+                pie de la tabla.
+              </p>
+            </div>
+          </div>
+          <div class="card">
+            <p>
+              Los datos se recogieron para estudiar nutrición y quieres usarlos
+              para una pregunta sobre hipertensión.
+            </p>
+            <button data-answer="esc4">Resolver</button>
+            <div id="esc4" class="answer">
+              <p>
+                Es uso secundario: necesita autorización del comité y, según el
+                caso, consentimiento. La minimización va en el mismo sentido:
+                pide solo las variables que tu pregunta necesita, no la base
+                entera por si acaso.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="exercise">
+          <label for="respuesta-privacidad"
+            >Qué variable quitarías o agruparías antes de compartir esta base, y
+            qué perderías al hacerlo</label
+          ><textarea
+            class="response"
+            id="respuesta-privacidad"
+            name="respuesta-privacidad"
+            placeholder="Escribe la variable, la razón y lo que se pierde."
+          ></textarea>
+        </div>
+        <p class="source">
+          Los conteos se calculan en tu navegador sobre las 20 filas de la
+          muestra docente anonimizada. Ningún dato sale de esta pestaña.
+        </p>
+      </section>
+      <section id="cierre" class="panel" role="tabpanel">
+        <h2>Tres frases de salida</h2>
+        <p class="question">
+          «Son 11 de 20, así que en Chimborazo el 55 % tiene hipertensión».
+        </p>
+        <p>
+          Corrige la frase en tres pasos: define qué es una fila en esta base,
+          explica por qué 11 de 20 no es la prevalencia de la provincia y nombra
+          una variable que agruparías antes de compartir la base.
+        </p>
+        <div class="exercise">
+          <label for="respuesta-salida">Tu respuesta en tres frases</label
+          ><textarea
+            class="response"
+            id="respuesta-salida"
+            name="respuesta-salida"
+            placeholder="Una frase por paso."
+          ></textarea>
+        </div>
+        <div class="actions">
+          <button data-answer="salidaClave">Comprobar el razonamiento</button>
+        </div>
+        <div id="salidaClave" class="answer">
+          <p>
+            Una fila es una persona de esta muestra, con tres diagnósticos
+            registrados y sin fecha. 11 de 20 describe a estas veinte personas:
+            sin diseño muestral ni criterio de medición no se extiende a la
+            provincia, y una proporción calculada sobre 20 casos deja un margen
+            de incertidumbre muy amplio.
+          </p>
+          <p>
+            La edad exacta es la variable que más reidentifica en esta base.
+            Agruparla en decenios baja de 20 a 9 las filas que quedan solas, a
+            costa de perder precisión en cualquier análisis por edad.
+          </p>
+        </div>
+        <p class="source">
+          Descarga tus respuestas al final de la página y adjúntalas en la tarea
+          que indique tu docente.
+        </p>
+      </section>
+      <section id="lecturas" class="panel" role="tabpanel">
+        <h2>Profundiza después del taller</h2>
+        <p>
+          Empieza por el módulo que responde a la pregunta que te quedó. El
+          laboratorio permite repetir los cálculos con la misma muestra.
+        </p>
+        <div class="reading-links">
+          <a href="../codigo_estadistico/index.html"
+            ><strong>Laboratorio de Código</strong
+            ><span
+              >Repite los cálculos de esta sesión sobre la muestra, paso a
+              paso.</span
+            ></a
+          >
+          <a href="../estadisticos_descubiertos/index.html"
+            ><strong>Estadísticos Clínicos</strong
+            ><span
+              >Descriptivos, tablas y gráficos a partir de una base real
+              anonimizada.</span
+            ></a
+          >
+          <a
+            href="../estadisticos_descubiertos/muestra-base-datos-anonimizada-chimborazo.html"
+            ><strong>La muestra de Chimborazo</strong
+            ><span
+              >Las 20 filas completas, con sus siete columnas y su origen.</span
+            ></a
+          >
+          <a href="../fundamentos-semioticos.html"
+            ><strong>Del signo al dato</strong
+            ><span
+              >Qué se pierde cuando un hallazgo clínico se convierte en una
+              columna.</span
+            ></a
+          >
+          <a href="../razonamiento_clinico/index.html"
+            ><strong>Cómo razonamos en clínica</strong
+            ><span
+              >Abducción, deducción e inducción: el puente con la sesión
+              1.</span
+            ></a
+          >
+          <a href="../probabilidad_estadistica/index.html"
+            ><strong>Proporciones e incertidumbre</strong
+            ><span
+              >Por qué una proporción sobre 20 casos dice menos de lo que
+              parece.</span
+            ></a
+          >
+        </div>
+        <p class="source">
+          La sesión 3 vuelve a la clínica con la tabla 2×2: sensibilidad,
+          especificidad y el papel de la prevalencia.
+        </p>
+      </section>
+    </main>
+    <footer class="work-footer">
+      <button id="downloadAnswers">Descargar mis respuestas</button>
+      <p id="downloadStatus" role="status">
+        Tus respuestas permanecen en esta pestaña mientras esté abierta.
+        Descárgalas antes de salir. Para entregarlas, adjunta el archivo en la
+        tarea que indique tu docente.
+      </p>
+      <p>
+        <a href="../../medicina_y_datos.html#u1">Volver a la unidad 1</a> ·
+        <a href="https://classroom.google.com/c/ODgyOTUwMDI5NDc3"
+          >Aula en Classroom</a
+        >
+      </p>
+    </footer>
+    <script src="sesion.js" defer></script>
+  </body>
+</html>
