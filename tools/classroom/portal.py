@@ -119,6 +119,8 @@ def generar(plan: Plan, raiz: Path, articulos: dict[str, Articulo]) -> str:
     css_version = sha256((raiz / "assets" / "tailwind.css").read_bytes()).hexdigest()[:12]
     ini, fin = plan.sesiones[0], plan.sesiones[-1]
     recesos = " y ".join(f"{r.day} de dic" for r in c.recesos)
+    repasos = ", ".join(r.strftime("%d/%m/%Y") for r in c.repasos)
+    nota_repaso = f'<p class="text-sm text-gray-600 mt-2">Repaso: {repasos}.</p>' if repasos else ""
     unidades = ""
     for u in plan.unidades:
         tarjetas = "".join(
@@ -205,6 +207,7 @@ def generar(plan: Plan, raiz: Path, articulos: dict[str, Articulo]) -> str:
           <i class="fas fa-calendar-days mr-2"></i>Miércoles {c.hora_inicio}, {c.duracion_min} min ·
           {_fecha(ini)} a {_fecha(fin)} · {len(plan.sesiones)} sesiones (receso {recesos})
         </p>
+        {nota_repaso}
         <p class="text-sm text-gray-500">{escape(c.seccion)}</p>
         <p class="mt-3">{enlaces_curso}</p>
       </div>

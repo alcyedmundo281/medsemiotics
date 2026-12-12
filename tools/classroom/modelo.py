@@ -26,6 +26,7 @@ class Curso(_Base):
     classroom_url: Texto | None = None
     silabo_pdf: Texto | None = None
     recesos: list[date]
+    repasos: list[date] = Field(default_factory=list)
 
 
 class Unidad(_Base):

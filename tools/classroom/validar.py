@@ -33,7 +33,7 @@ def errores(plan: Plan, raiz: Path, condiciones_publicadas: set[str]) -> list[st
             fallos.append(f"Sesión {s.n}: {s.fecha} no es miércoles.")
         if previa is not None:
             esperada = previa + timedelta(days=7)
-            while esperada in plan.curso.recesos:
+            while esperada in plan.curso.recesos or esperada in plan.curso.repasos:
                 esperada += timedelta(days=7)
             if s.fecha != esperada:
                 fallos.append(f"Sesión {s.n}: fecha {s.fecha}, se esperaba {esperada}.")

@@ -15,6 +15,10 @@
 > orden, su contenido y los recesos del 23 y 30 de diciembre; el cierre pasa al 31 de marzo
 > de 2027.
 
+> **Ajuste del 11 de diciembre de 2026 (hora de Quito).** El 09 de diciembre se repasó la sesión 1.
+> La sesión 2 inicia el 16 de diciembre; las siguientes mantienen su orden y se recorren un turno.
+> Se mantienen los recesos del 23 y 30 de diciembre; el cierre queda el 07 de abril de 2027.
+
 ---
 
 ## 1. Datos informativos
@@ -25,7 +29,7 @@
 | **Docente**             | Dr. Alcy Torres — Medicina Interna                                                                                                  |
 | **Período**             | 2026-2027                                                                                                                            |
 | **Horario**             | Miércoles 20:00–21:30 (1 sesión semanal de 90 min)                                                                                  |
-| **Inicio / fin**        | 02 de diciembre de 2026 / 31 de marzo de 2027 (16 sesiones; receso 23 y 30 de dic)                                                                       |
+| **Inicio / fin**        | 02 de diciembre de 2026 / 07 de abril de 2027 (16 sesiones; receso 23 y 30 de dic)                                                                       |
 | **Plataforma web**      | <https://powersemiotics.com/medsemiotics/index.html> y <https://powersemiotics.com/medsemiotics/medicina_y_datos.html>             |
 | **Aula virtual**        | Google Classroom de la cátedra                                                                                                      |
 | **Fuente clínica**      | [medsemiotics-db](https://github.com/alcyedmundo281/medsemiotics-db): hallazgos, LR+, LR−, sensibilidad, especificidad y referencias |
@@ -89,36 +93,36 @@ los sustituye por cifras de memoria.
 | Sem. | Tema                                                                                                         | Caso ancla (blog)                                           | Recurso en el sitio                                          |
 | :--: | :----------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------- | :----------------------------------------------------------- |
 | 1 · 02 dic 2026 | El razonamiento clínico como inferencia: abducción, deducción, inducción; qué es un hallazgo como evidencia  | Presentación del blog; recorrido por un artículo completo   | Fundamentos semióticos; Razonamiento clínico                 |
-| 2 · 09 dic 2026 | Datos clínicos: tipos de variable, bases relacionales, ENSANUT, MIMIC-IV, desidentificación y ética          | Datos de Chimborazo (continuidad con el Deber de julio)     | Laboratorio de Código; Estadísticos Clínicos                 |
-| 3 · 16 dic 2026 | Tabla 2×2: sensibilidad, especificidad, VPP y VPN; por qué el VPP depende de la prevalencia                  | HM6009 Faringitis estreptocócica                            | Cuantificando la incertidumbre                               |
-| 4 · 06 ene 2027 | De sens/esp a **LR+ y LR−**: definición, interpretación, magnitudes que cambian la conducta                  | HM6007 Síndrome coronario agudo (descenso del ST)           | Cuantificando la incertidumbre; artículo HM6007              |
+| 2 · 16 dic 2026 | Datos clínicos: tipos de variable, bases relacionales, ENSANUT, MIMIC-IV, desidentificación y ética          | Datos de Chimborazo (continuidad con el Deber de julio)     | Laboratorio de Código; Estadísticos Clínicos                 |
+| 3 · 06 ene 2027 | Tabla 2×2: sensibilidad, especificidad, VPP y VPN; por qué el VPP depende de la prevalencia                  | HM6009 Faringitis estreptocócica                            | Cuantificando la incertidumbre                               |
+| 4 · 13 ene 2027 | De sens/esp a **LR+ y LR−**: definición, interpretación, magnitudes que cambian la conducta                  | HM6007 Síndrome coronario agudo (descenso del ST)           | Cuantificando la incertidumbre; artículo HM6007              |
 
 ### Unidad 2 — Razonar con probabilidades (semanas 5–8)
 
 | Sem. | Tema                                                                                          | Caso ancla (blog)                                              | Recurso en el sitio                |
 | :--: | :-------------------------------------------------------------------------------------------- | :------------------------------------------------------------- | :--------------------------------- |
-| 5 · 13 ene 2027 | Probabilidad pretest, odds y nomograma de Fagan; intuición bayesiana y falacia de la tasa base | HM6043 Apendicitis aguda                                       | La Intuición Bayesiana             |
-| 6 · 20 ene 2027 | Combinar hallazgos: producto de LR, independencia condicional y sus límites                    | HM6040 Pancreatitis aguda; HM6042 Colecistitis aguda           | Artículos HM6040 y HM6042          |
-| 7 · 27 ene 2027 | Umbrales de prueba y de tratamiento; cuándo una prueba no debe pedirse                         | HM6044 Tromboembolia pulmonar; HM6035 Trombosis venosa profunda | Artículos HM6044 y HM6035          |
-| 8 · 03 feb 2027 | **Evaluación 1:** razonamiento bayesiano sobre casos nuevos                                    | Casos no vistos de la lista de condiciones                     | Reto clínico                       |
+| 5 · 20 ene 2027 | Probabilidad pretest, odds y nomograma de Fagan; intuición bayesiana y falacia de la tasa base | HM6043 Apendicitis aguda                                       | La Intuición Bayesiana             |
+| 6 · 27 ene 2027 | Combinar hallazgos: producto de LR, independencia condicional y sus límites                    | HM6040 Pancreatitis aguda; HM6042 Colecistitis aguda           | Artículos HM6040 y HM6042          |
+| 7 · 03 feb 2027 | Umbrales de prueba y de tratamiento; cuándo una prueba no debe pedirse                         | HM6044 Tromboembolia pulmonar; HM6035 Trombosis venosa profunda | Artículos HM6044 y HM6035          |
+| 8 · 10 feb 2027 | **Evaluación 1:** razonamiento bayesiano sobre casos nuevos                                    | Casos no vistos de la lista de condiciones                     | Reto clínico                       |
 
 ### Unidad 3 — Cuán seguro es el número (semanas 9–12)
 
 | Sem. | Tema                                                                                                              | Caso ancla (blog)                                         | Recurso en el sitio                          |
 | :--: | :---------------------------------------------------------------------------------------------------------------- | :-------------------------------------------------------- | :------------------------------------------- |
-| 9 · 10 feb 2027 | Incertidumbre estadística: IC 95 %, valor p, tamaño de efecto; leer el IC de un LR                                | HM6007 (LR+ 5.3, IC 2.1–8.6) y HM6036 Neumonía infantil   | Cuantificando la incertidumbre               |
-| 10 · 17 feb 2027 | Calidad de los estudios de exactitud: STARD, QUADAS-2, sesgo de espectro y de verificación                        | HM6034 Cáncer de mama                                     | Artículo HM6034                              |
-| 11 · 24 feb 2027 | Reglas de decisión clínica, puntos de corte y curvas ROC                                                          | HM6038 Lesión intracraneal en TCE leve                    | Artículo HM6038                              |
-| 12 · 03 mar 2027 | Sesgos cognitivos (anclaje, disponibilidad) y **causalidad**: confusión, colisionadores, DAG                      | CausalMed: el caso TRH; reingresos y TEV en Chimborazo    | Sesgos de la mente; Inferencia causal        |
+| 9 · 17 feb 2027 | Incertidumbre estadística: IC 95 %, valor p, tamaño de efecto; leer el IC de un LR                                | HM6007 (LR+ 5.3, IC 2.1–8.6) y HM6036 Neumonía infantil   | Cuantificando la incertidumbre               |
+| 10 · 24 feb 2027 | Calidad de los estudios de exactitud: STARD, QUADAS-2, sesgo de espectro y de verificación                        | HM6034 Cáncer de mama                                     | Artículo HM6034                              |
+| 11 · 03 mar 2027 | Reglas de decisión clínica, puntos de corte y curvas ROC                                                          | HM6038 Lesión intracraneal en TCE leve                    | Artículo HM6038                              |
+| 12 · 10 mar 2027 | Sesgos cognitivos (anclaje, disponibilidad) y **causalidad**: confusión, colisionadores, DAG                      | CausalMed: el caso TRH; reingresos y TEV en Chimborazo    | Sesgos de la mente; Inferencia causal        |
 
 ### Unidad 4 — Datos, IA y comunicación (semanas 13–16)
 
 | Sem. | Tema                                                                                                    | Caso ancla (blog)                                       | Recurso en el sitio                          |
 | :--: | :------------------------------------------------------------------------------------------------------ | :------------------------------------------------------ | :------------------------------------------- |
-| 13 · 10 mar 2027 | Laboratorio de datos: consultas SQL y análisis en R/Python; calcular sens/esp/LR desde una base         | Base anonimizada de Chimborazo                          | Laboratorio de Código                        |
-| 14 · 17 mar 2027 | Modelos de predicción e IA clínica: discriminación, calibración, validación externa, explicabilidad    | HM6030 Infarto agudo de miocardio                       | Razonamiento clínico: IA explicable          |
-| 15 · 24 mar 2027 | Comunicar el riesgo: frecuencias naturales, visualización y decisión compartida                         | HM6029 Hipertensión arterial esencial                   | Comunicación y visualización                 |
-| 16 · 31 mar 2027 | **Evaluación final / proyecto integrador** (ver §7)                                                     | Caso elegido por el grupo                               | Todos                                        |
+| 13 · 17 mar 2027 | Laboratorio de datos: consultas SQL y análisis en R/Python; calcular sens/esp/LR desde una base         | Base anonimizada de Chimborazo                          | Laboratorio de Código                        |
+| 14 · 24 mar 2027 | Modelos de predicción e IA clínica: discriminación, calibración, validación externa, explicabilidad    | HM6030 Infarto agudo de miocardio                       | Razonamiento clínico: IA explicable          |
+| 15 · 31 mar 2027 | Comunicar el riesgo: frecuencias naturales, visualización y decisión compartida                         | HM6029 Hipertensión arterial esencial                   | Comunicación y visualización                 |
+| 16 · 07 abr 2027 | **Evaluación final / proyecto integrador** (ver §7)                                                     | Caso elegido por el grupo                               | Todos                                        |
 
 > La lista de casos ancla es una propuesta. Cualquiera de las 48 condiciones puede
 > sustituirla; conviene preferir las que ya tienen caso socrático publicado (`casos/`) y
@@ -155,11 +159,11 @@ Se **mantienen las ponderaciones** de la cátedra y de los sílabos de Neurolog�
 
 | Tarea                                   | Componente   | Se publica       | Se entrega       |
 | :-------------------------------------- | :----------- | :--------------- | :--------------- |
-| Informe de caso · Unidad 1              | Formativa    | 16 dic 2026 (s3) | 13 ene 2027 (s5) |
-| Informe de caso · Unidad 2              | Formativa    | 20 ene 2027 (s6) | 27 ene 2027 (s7) |
-| Informe de caso · Unidad 3              | Formativa    | 17 feb 2027 (s10) | 03 mar 2027 (s12) |
-| Evaluación 1 · Razonamiento bayesiano   | Sumativa 1   | 03 feb 2027 (s8) | 03 feb 2027 (s8) |
-| Proyecto integrador (parejas)           | Sumativa final | 10 mar 2027 (s13) | 31 mar 2027 (s16) |
+| Informe de caso · Unidad 1              | Formativa    | 06 ene 2027 (s3) | 20 ene 2027 (s5) |
+| Informe de caso · Unidad 2              | Formativa    | 27 ene 2027 (s6) | 03 feb 2027 (s7) |
+| Informe de caso · Unidad 3              | Formativa    | 24 feb 2027 (s10) | 10 mar 2027 (s12) |
+| Evaluación 1 · Razonamiento bayesiano   | Sumativa 1   | 10 feb 2027 (s8) | 10 feb 2027 (s8) |
+| Proyecto integrador (parejas)           | Sumativa final | 17 mar 2027 (s13) | 07 abr 2027 (s16) |
 
 Puntos sobre 20: formativa 8, sumativa 1 = 5, sumativa final = 7.
 
@@ -182,7 +186,7 @@ Puntos sobre 20: formativa 8, sumativa 1 = 5, sumativa final = 7.
 
 ## 9. Pendientes para el docente
 
-1. Confirmar que la Evaluación 1 (sesión 8, 03 feb 2027) y el cierre (sesión 16, 31 mar 2027) caen en semana lectiva.
+1. Confirmar que la Evaluación 1 (sesión 8, 10 feb 2027) y el cierre (sesión 16, 07 abr 2027) caen en semana lectiva.
 2. Confirmar la lista de casos ancla y si algún caso socrático nuevo debe redactarse (skill `caso-socratico`; requiere revisor humano nominado).
 3. Decidir si el sílabo se publica en el sitio o se archiva como documento docente (ver `MIGRATION.md`: el sílabo de Gastroenterología se marcó «Archivar»).
 4. Revisar las referencias de las sesiones 10–15, que son propuestas y no han sido verificadas contra PubMed en este borrador.
