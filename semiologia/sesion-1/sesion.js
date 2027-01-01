@@ -156,7 +156,10 @@ const maniobras = {
       ],
       ['Disminuye', 'Mayor poscarga mantiene abierta la vía de salida'],
       ['Aumenta', 'Cuesta más salir a la aorta y se regurgita más'],
-      ['Aumenta', 'Más volumen regurgitado tras el clic'],
+      [
+        'Suele disminuir',
+        'El mayor volumen ventricular retrasa el clic y acorta el soplo del prolapso',
+      ],
     ],
   },
 };
