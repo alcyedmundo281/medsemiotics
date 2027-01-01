@@ -46,6 +46,8 @@ function ejercicio(contenedor, nombre, opciones, items) {
           otro.setAttribute('aria-pressed', String(otro === boton)),
         );
         fila.classList.remove('ok', 'ko');
+        // La puntuación anterior ya no describe lo elegido, y se descarga.
+        document.getElementById(`${nombre}Feedback`).textContent = '';
       });
       opts.append(boton);
     });
