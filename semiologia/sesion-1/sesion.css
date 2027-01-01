@@ -504,3 +504,27 @@ video {
     padding: 7px;
   }
 }
+.ventanas figure {
+  margin: 16px 0;
+}
+.ventanas figure img {
+  display: block;
+  width: 100%;
+  max-height: 320px;
+  object-fit: contain;
+  background: #000;
+  border-radius: 8px;
+}
+.ventanas figcaption {
+  color: var(--muted);
+  font-size: 15px;
+  margin-top: 8px;
+}
+.signo-atlas dt {
+  color: var(--mint);
+  font-weight: 700;
+  margin-top: 12px;
+}
+.signo-atlas dd {
+  margin: 2px 0 0;
+}

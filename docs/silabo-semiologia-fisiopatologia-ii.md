@@ -31,16 +31,15 @@ respiratorio, abdomen y digestivo, renal y reproductivo.
 Tres decisiones definen este curso:
 
 1. **Cinco maniobras, no cuatro.** A la inspección, la palpación, la percusión y la auscultación se
-   suma la **insonación**: el ecógrafo junto a la cama, usado para responder preguntas binarias que
-   cambian la conducta en minutos. No sustituye al estudio formal de imagen y el curso lo declara en
+   suma la **insonación**: el ecógrafo junto a la cama, usado para responder preguntas
+   concretas que cambian la conducta en minutos. No sustituye al estudio formal de imagen y el curso lo declara en
    cada sesión.
 2. **Cada hallazgo vale lo que mueve la probabilidad.** El examen físico se evalúa con las mismas
    herramientas que cualquier prueba diagnóstica: sensibilidad, especificidad y razones de
    verosimilitud. Los módulos de Medicina y Ciencia del sitio aportan ese marco.
 3. **La cadena completa.** Síntoma, signo, síndrome y enfermedad no son sinónimos. La semiología
-   reconoce el patrón; la fisiopatología explica el mecanismo; solo con la causa hay enfermedad. El
-   índice clínico del proyecto lo muestra con datos: de sus términos cardiovasculares, 73 son signos
-   y 33 síndromes, y ninguno está tipado como enfermedad.
+   reconoce el patrón; la fisiopatología explica el mecanismo; solo con la causa
+   hay enfermedad.
 
 ## 3. Unidades
 
@@ -115,6 +114,10 @@ nunca el texto.
   — del hallazgo a la hipótesis.
 - [Implementación de POCUS](https://powersemiotics.com/medsemiotics/medicina_e_implementacion/POCUS-implementacion.html)
   — qué hace falta para que la insonación funcione en un servicio.
+
+- [biosemiotics](https://www.biosemiotics.net/) — atlas de POCUS del proyecto, fuente de la insonación
+  en todas las unidades. Cada ficha declara lo que se ve, lo que significa, lo que decide y dónde no
+  confiar.
 
 ## 8. Qué falta confirmar antes de publicar este sílabo
 

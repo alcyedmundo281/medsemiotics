@@ -197,11 +197,11 @@ const itemsPocus = [
     'apical',
   ],
   [
-    'Choque de la punta desplazado: ¿hay dilatación y cómo se contrae?',
+    'Choque de la punta desplazado y soplo aórtico: quieres ver a la vez ventrículo izquierdo, mitral y raíz aórtica',
     'largo',
   ],
   [
-    'Tras un infarto: ¿la contracción falla en todo el ventrículo o en una pared?',
+    'Levantamiento paraesternal: ¿el tabique está aplanado y el ventrículo izquierdo tiene forma de «D»?',
     'corto',
   ],
 ];
@@ -228,7 +228,7 @@ const itemsCadena = [
   ['Roce pericárdico', 'signo'],
   ['Insuficiencia cardiaca congestiva', 'sindrome'],
   ['Pulso en meseta (parvus et tardus)', 'signo'],
-  ['Fibrilación auricular', 'sindrome'],
+  ['Edema pulmonar', 'sindrome'],
 ];
 const comprobarCadena = ejercicio(
   'cadenaQuiz',
