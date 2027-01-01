@@ -12,6 +12,7 @@ module.exports = {
     "./medicina_e_implementacion/**/*.html",
     "./medicina_y_datos/**/*.html",
     "./neurologia/**/*.html",
+    "./semiologia/**/*.html",
     "./**/*.jsx",
     "!./**/node_modules/**",
     "!./**/dist/**",
