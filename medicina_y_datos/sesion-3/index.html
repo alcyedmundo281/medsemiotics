@@ -1,0 +1,565 @@
+<!doctype html>
+<html lang="es">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tabla 2×2 · Medicina y Ciencia · Sesión 3</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      background: #101e2c;
+      color: #f4f2eb;
+      font:
+        19px/1.5 "Segoe UI",
+        sans-serif;
+    }
+    main {
+      max-width: 1050px;
+      margin: auto;
+      padding: 32px 5%;
+    }
+    a,
+    summary,
+    h3,
+    label {
+      color: #82dac5;
+    }
+    h1,
+    h2 {
+      line-height: 1.13;
+      margin: 18px 0;
+    }
+    h1 {
+      font-size: clamp(36px, 5vw, 58px);
+    }
+    h2 {
+      font-size: clamp(25px, 4vw, 36px);
+    }
+    p {
+      max-width: 74ch;
+    }
+    header,
+    section {
+      border-bottom: 1px solid #426074;
+      padding: 12px 0 28px;
+    }
+    section {
+      padding-top: 28px;
+    }
+    small,
+    output {
+      color: #f6c66c;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px 24px;
+    }
+    button,
+    input,
+    textarea {
+      font: inherit;
+      border: 1px solid #6a8a9d;
+      border-radius: 6px;
+    }
+    button,
+    summary {
+      cursor: pointer;
+    }
+    button {
+      background: #82dac5;
+      color: #10222b;
+      font-weight: 650;
+      padding: 10px 16px;
+      margin: 8px 6px 8px 0;
+    }
+    input,
+    textarea {
+      background: #fff;
+      color: #152535;
+      padding: 8px;
+      max-width: 100%;
+    }
+    input[type="number"] {
+      width: 6em;
+    }
+    textarea {
+      display: block;
+      width: 100%;
+      margin: 8px 0 16px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-variant-numeric: tabular-nums;
+    }
+    th,
+    td {
+      padding: 12px;
+      border: 1px solid #496579;
+      text-align: center;
+    }
+    th {
+      background: #193044;
+    }
+    th:first-child {
+      text-align: left;
+    }
+    details,
+    aside {
+      padding: 16px 20px;
+      background: #193044;
+      border-left: 4px solid #82dac5;
+      margin: 16px 0;
+    }
+    output {
+      display: block;
+    }
+    input[aria-invalid="true"] {
+      outline: 3px solid #f6c66c;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+    label {
+      display: block;
+    }
+    input[type="range"] {
+      width: 100%;
+      accent-color: #82dac5;
+    }
+    .data {
+      font-size: 1.3em;
+      font-weight: 650;
+    }
+    footer {
+      padding: 22px 0;
+    }
+    @media (max-width: 620px) {
+      body {
+        font-size: 16px;
+      }
+      main {
+        padding: 20px 4%;
+      }
+      th,
+      td {
+        padding: 6px 3px;
+      }
+      input[type="number"] {
+        width: 4em;
+        padding: 5px;
+      }
+      table {
+        font-size: 14px;
+      }
+      .grid {
+        grid-template-columns: 1fr;
+      }
+    }
+    @media print {
+      body,
+      main,
+      th,
+      td,
+      label,
+      h3,
+      small,
+      a,
+      summary,
+      output {
+        color: #111;
+        background: white;
+      }
+      button,
+      nav {
+        display: none;
+      }
+      table,
+      aside,
+      details {
+        break-inside: avoid;
+      }
+    }
+  </style>
+  <main>
+    <header>
+      <nav>
+        <a
+          href="https://powersemiotics.com/medsemiotics/medicina_y_datos.html#sesion-3"
+          >Medicina y Ciencia</a
+        ><a href="hoja-trabajo.pdf" download>Hoja de trabajo · PDF</a
+        ><a href="clase.pdf">Material de clase · PDF</a>
+      </nav>
+      <p>
+        <small>UNIDAD 1 &nbsp; / &nbsp; SESIÓN 3 &nbsp; / &nbsp; 90 MIN</small>
+      </p>
+      <h1>Una prueba positiva.<br />¿Qué probabilidad tengo?</h1>
+      <p>
+        Reconstruye una tabla 2×2 y elige el denominador de la sensibilidad, la
+        especificidad y los valores predictivos positivo (VPP) y negativo (VPN).
+      </p>
+      <nav>
+        <a href="#caso">Caso</a><a href="#tabla">Tabla 2×2</a
+        ><a href="#medidas">Cálculos</a><a href="#comparar">Prevalencia</a
+        ><a href="#cierre">Cierre</a>
+      </nav>
+    </header>
+    <section id="caso">
+      <small>01 &nbsp; / &nbsp; ANTES DE CALCULAR</small>
+      <h2>¿Basta con el exudado?</h2>
+      <p>
+        Antes de clase, lee el
+        <a
+          href="https://powersemiotics.com/medsemiotics/post.html?slug=faringitis-estreptococica-exudado-criterios-centor"
+          >caso de faringitis estreptocócica</a
+        >. Identifica un hallazgo y una hipótesis. Trae una calculadora y la
+        hoja impresa o usa esta página.
+      </p>
+      <aside>
+        Una persona de 22 años consulta por odinofagia y fiebre. Presenta
+        exudado amigdalino. Una prueba rápida da positivo. Alguien afirma que la
+        sensibilidad del 80 % significa que hay un 80 % de probabilidad de
+        infección.
+      </aside>
+      <p>
+        Trabaja en pareja. Una persona reconstruye los datos y la otra verifica
+        las sumas. Intercambien papeles para los cálculos. Cada estudiante
+        redacta su cierre.
+      </p>
+      <label
+        >¿Qué grupo contarías para responderle? Escribe tu predicción.<textarea
+          id="pred"
+          rows="2"
+        ></textarea>
+      </label>
+      <p>
+        El caso y todos los números del taller son simulados. Usamos el cultivo
+        como referencia del ejercicio. Los porcentajes describen estas
+        poblaciones ficticias.
+      </p>
+    </section>
+    <section id="tabla">
+      <small>02 &nbsp; / &nbsp; POBLACIÓN A</small>
+      <h2>Reconstruye el informe del laboratorio</h2>
+      <p>
+        Se aplicaron ambas pruebas a 200 personas. Hubo 50 cultivos positivos y
+        55 pruebas rápidas positivas. En 40 personas ambas pruebas fueron
+        positivas.
+      </p>
+      <table>
+        <thead>
+          <tr>
+            <th>Prueba rápida</th>
+            <th>Cultivo +</th>
+            <th>Cultivo −</th>
+            <th>Total</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th>Positiva</th>
+            <td>
+              <input
+                type="number"
+                min="0"
+                id="vp"
+                aria-label="Prueba positiva, cultivo positivo"
+              />
+            </td>
+            <td>
+              <input
+                type="number"
+                min="0"
+                id="fp"
+                aria-label="Prueba positiva, cultivo negativo"
+              />
+            </td>
+            <td>55</td>
+          </tr>
+          <tr>
+            <th>Negativa</th>
+            <td>
+              <input
+                type="number"
+                min="0"
+                id="fn"
+                aria-label="Prueba negativa, cultivo positivo"
+              />
+            </td>
+            <td>
+              <input
+                type="number"
+                min="0"
+                id="vn"
+                aria-label="Prueba negativa, cultivo negativo"
+              />
+            </td>
+            <td>145</td>
+          </tr>
+          <tr>
+            <th>Total</th>
+            <td>50</td>
+            <td>150</td>
+            <td>200</td>
+          </tr>
+        </tbody>
+      </table>
+      <button id="checkTable">Comprobar conteos</button
+      ><output id="resultTable"></output>
+      <details>
+        <summary>Pista para reconstruir las celdas</summary>
+        <p>
+          Ubica las coincidencias positivas. Resta ese número de cada marginal
+          positivo. Completa la esquina restante y revisa filas y columnas.
+        </p>
+      </details>
+    </section>
+    <section id="medidas">
+      <small>03 &nbsp; / &nbsp; CUATRO PREGUNTAS</small>
+      <h2>¿De qué grupo partes?</h2>
+      <p>
+        En tu hoja escribe cada fracción. Aquí introduce el porcentaje de 0 a
+        100 con una cifra decimal. Usa coma o punto.
+      </p>
+      <div class="grid">
+        <label
+          >Sensibilidad · Entre los cultivos positivos, ¿qué porcentaje detectó
+          la prueba?<br /><input id="se" type="text" inputmode="decimal" />
+          %</label
+        >
+        <label
+          >Especificidad · Entre los cultivos negativos, ¿qué porcentaje dio
+          negativo?<br /><input id="sp" type="text" inputmode="decimal" />
+          %</label
+        >
+        <label
+          >VPP · Entre las pruebas positivas, ¿qué porcentaje tuvo cultivo
+          positivo?<br /><input id="vpp" type="text" inputmode="decimal" />
+          %</label
+        >
+        <label
+          >VPN · Entre las pruebas negativas, ¿qué porcentaje tuvo cultivo
+          negativo?<br /><input id="vpn" type="text" inputmode="decimal" />
+          %</label
+        >
+      </div>
+      <button id="checkRates">Comprobar porcentajes</button
+      ><output id="resultRates"></output>
+      <details>
+        <summary>Consultar fórmulas</summary>
+        <p>
+          VP y VN son verdaderos positivos y negativos. FP y FN son falsos
+          positivos y negativos. Multiplica cada fracción por 100.
+        </p>
+        <p>
+          Sensibilidad = VP / (VP + FN)<br />Especificidad = VN / (VN + FP)<br />VPP
+          = VP / (VP + FP)<br />VPN = VN / (VN + FN)
+        </p>
+      </details>
+    </section>
+    <section id="comparar">
+      <small>04 &nbsp; / &nbsp; POBLACIÓN B</small>
+      <h2>La misma prueba en otra población</h2>
+      <p>
+        Antes de mover el control, predice qué ocurrirá con el VPP y el VPN si
+        la prevalencia baja del 25 % al 10 %. Mantenemos 200 personas,
+        sensibilidad del 80 % y especificidad del 90 %.
+      </p>
+      <label
+        >Mi predicción y su explicación<textarea
+          id="change"
+          rows="2"
+        ></textarea>
+      </label>
+      <label for="prev">Prevalencia simulada</label
+      ><output id="prevValue"></output>
+      <input id="prev" type="range" min="5" max="95" step="5" value="25" />
+      <button id="a">A · 25 %</button><button id="b">B · 10 %</button>
+      <table>
+        <thead>
+          <tr>
+            <th>Prueba rápida</th>
+            <th>Cultivo +</th>
+            <th>Cultivo −</th>
+            <th>Total</th>
+          </tr>
+        </thead>
+        <tbody id="matrix"></tbody>
+      </table>
+      <output class="data" id="rates"></output>
+      <p>
+        Compara cuántos verdaderos y falsos positivos hay en cada población.
+        ¿Por qué cambia el significado de un positivo?
+      </p>
+    </section>
+    <section id="cierre">
+      <small>05 &nbsp; / &nbsp; AUTOEVALUACIÓN</small>
+      <h2>Audita el informe</h2>
+      <p>1. Un informe llama «sensibilidad» a 40/55. ¿Qué está midiendo?</p>
+      <p>
+        2. Alguien cambia 10 falsos negativos por 10 verdaderos negativos, sin
+        modificar el resto. ¿Qué total permite detectar el error?
+      </p>
+      <p>
+        3. Si solo se verifican los resultados positivos con cultivo, ¿qué
+        medida se puede calcular? ¿Cuántas personas de B con prueba negativa
+        tuvieron cultivo positivo?
+      </p>
+      <label
+        >Mis respuestas a las tres preguntas<textarea
+          id="audit"
+          rows="5"
+        ></textarea>
+      </label>
+      <details>
+        <summary>Contrastar mis respuestas</summary>
+        <p>
+          1. Es el VPP. El denominador son los 55 positivos de la prueba rápida.
+          La sensibilidad parte de los 50 cultivos positivos.
+        </p>
+        <p>
+          2. La columna de cultivo positivo bajaría de 50 a 40 y la de negativos
+          subiría de 150 a 160. El total de 200 seguiría cuadrando.
+        </p>
+        <p>
+          3. Si se verifican todos los positivos solo se obtiene el VPP. En B, 4
+          de 166 negativos tuvieron cultivo positivo (2,4 %). El VPN es 162/166
+          (97,6 %).
+        </p>
+      </details>
+      <label
+        >Cierre individual · En tres frases, responde a la persona del caso con
+        frecuencias naturales, explica qué cambia en B y señala una limitación
+        de la simulación.<textarea id="exit" rows="5"></textarea>
+      </label>
+      <button id="download">Descargar mis respuestas · TXT</button
+      ><output id="saved"></output>
+      <p>
+        Descarga antes de salir. Las respuestas se mantienen en esta pestaña y
+        se pierden al recargar. Usa solo datos simulados.
+      </p>
+    </section>
+    <footer>
+      <a href="https://powersemiotics.com/medsemiotics/reto.html"
+        >Continuar en el Reto clínico</a
+      >
+    </footer>
+  </main>
+  <script>
+    const el = (id) => document.getElementById(id);
+    const counts = { vp: 40, fp: 15, fn: 10, vn: 135 };
+    const rates = { se: 80, sp: 90, vpp: 4000 / 55, vpn: 13500 / 145 };
+    const labels = {
+      vp: "VP",
+      fp: "FP",
+      fn: "FN",
+      vn: "VN",
+      se: "Sensibilidad",
+      sp: "Especificidad",
+      vpp: "VPP",
+      vpn: "VPN",
+    };
+    function check(values, result) {
+      const errors = [];
+      for (const [id, expected] of Object.entries(values)) {
+        const input = el(id);
+        const raw = input.value.trim().replace(",", ".");
+        const valid =
+          /^\d+(\.\d+)?$/.test(raw) &&
+          Math.abs(Number(raw) - expected) <
+            (values === counts ? 0.000001 : 0.051);
+        input.setAttribute("aria-invalid", String(!valid));
+        if (!valid) errors.push(labels[id]);
+      }
+      el(result).textContent = errors.length
+        ? "Revisa estos campos · " + errors.join(", ")
+        : "Correcto. Explica a tu pareja cómo elegiste cada denominador.";
+    }
+    el("checkTable").onclick = () => check(counts, "resultTable");
+    el("checkRates").onclick = () => check(rates, "resultRates");
+    for (const id of Object.keys(labels))
+      el(id).oninput = () => {
+        el(id).removeAttribute("aria-invalid");
+        el(id in counts ? "resultTable" : "resultRates").textContent = "";
+      };
+    const percent = (x) =>
+      (100 * x).toLocaleString("es-EC", {
+        minimumFractionDigits: 1,
+        maximumFractionDigits: 1,
+      }) + " %";
+    function simulate() {
+      const p = Number(el("prev").value);
+      const sick = p * 2;
+      const healthy = 200 - sick;
+      const vp = Math.round(sick * 0.8);
+      const vn = Math.round(healthy * 0.9);
+      const fp = healthy - vn;
+      const fn = sick - vp;
+      el("prevValue").textContent = p + " %";
+      el("matrix").replaceChildren();
+      for (const row of [
+        ["Positiva", vp, fp, vp + fp],
+        ["Negativa", fn, vn, fn + vn],
+        ["Total", sick, healthy, 200],
+      ]) {
+        const tr = el("matrix").insertRow();
+        for (const value of row) tr.insertCell().textContent = value;
+      }
+      el("rates").textContent =
+        "VPP " +
+        percent(vp / (vp + fp)) +
+        "  ·  VPN " +
+        percent(vn / (vn + fn));
+    }
+    el("prev").oninput = simulate;
+    for (const [id, value] of [
+      ["a", 25],
+      ["b", 10],
+    ])
+      el(id).onclick = () => {
+        el("prev").value = value;
+        simulate();
+      };
+    simulate();
+    el("download").onclick = () => {
+      const data = [
+        "Medicina y Ciencia · Sesión 3",
+        "Predicción inicial",
+        el("pred").value,
+        "Población A",
+      ];
+      for (const id of Object.keys(labels))
+        data.push(
+          labels[id] +
+            " = " +
+            (el(id).value || "pendiente") +
+            (id in rates ? " %" : ""),
+        );
+      data.push(
+        "Comparación con B",
+        el("change").value,
+        "Autoevaluación",
+        el("audit").value,
+        "Cierre individual",
+        el("exit").value,
+      );
+      const url = URL.createObjectURL(
+        new Blob([data.join("\n")], { type: "text/plain;charset=utf-8" }),
+      );
+      const link = document.createElement("a");
+      link.href = url;
+      link.download = "sesion-3-respuestas.txt";
+      link.click();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+      el("saved").textContent =
+        "Descarga solicitada. Comprueba el archivo en tu carpeta de descargas.";
+    };
+  </script>
+</html>
